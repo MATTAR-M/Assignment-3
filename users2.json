@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Eliot",
+    "email": "elliotold@gmail.com",
+    "age": 27,
+    "id": 1
+  },
+  {
+    "name": "mohamed",
+    "email": "mohamed@gmail.com",
+    "age": 21,
+    "id": 2
+  },
+  {
+    "name": "Ahmed",
+    "email": "ahmed@gmail.com",
+    "age": 27,
+    "id": 3
+  },
+  {
+    "name": "Ibrahem",
+    "email": "Ibra@gmail.com",
+    "age": 35,
+    "id": 4
+  },
+  {
+    "name": "Eyad",
+    "email": "Eyad@gmail.com",
+    "age": 14,
+    "id": 5
+  },
+  {
+    "name": "medo",
+    "email": "moda@gmail.com",
+    "age": 29,
+    "id": 6
+  },
+  {
+    "name": "medo",
+    "email": "moda1@gmail.com",
+    "age": 29,
+    "id": 7
+  }
+]
